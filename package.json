@@ -1,0 +1,16 @@
+{
+  "name": "hello-world-javascript",
+  "version": "1.0.0",
+  "description": "Hello World JavaScript app",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "4.16.2",
+    "node-serialize": "0.0.5",
+    "lodash": "4.17.4",
+    "jquery": "2.1.4",
+    "moment": "2.19.0"
+  }
+}
